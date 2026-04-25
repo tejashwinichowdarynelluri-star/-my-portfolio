@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejashwini | Portfolio</title>
+    <meta name="description" content="Personal portfolio website of Tejashwini — B.Tech student showcasing skills, projects, achievements, and education.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon"><i class="fas fa-sparkles"></i></span>
+            <span class="brand-text">Tejashwini</span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active" data-tab="home"><i class="fas fa-home"></i><span>Home</span></a></li>
+            <li><a href="#personal" class="nav-link" data-tab="personal"><i class="fas fa-user"></i><span>Personal</span></a></li>
+            <li><a href="#contact" class="nav-link" data-tab="contact"><i class="fas fa-address-book"></i><span>Contact</span></a></li>
+            <li><a href="#about" class="nav-link" data-tab="about"><i class="fas fa-circle-info"></i><span>About</span></a></li>
+            <li><a href="#education" class="nav-link" data-tab="education"><i class="fas fa-graduation-cap"></i><span>Education</span></a></li>
+            <li><a href="#skills" class="nav-link" data-tab="skills"><i class="fas fa-code"></i><span>Skills</span></a></li>
+            <li><a href="#achievements" class="nav-link" data-tab="achievements"><i class="fas fa-trophy"></i><span>Achievements</span></a></li>
+            <li><a href="#projects" class="nav-link" data-tab="projects"><i class="fas fa-diagram-project"></i><span>Projects</span></a></li>
+            <li><a href="#hobbies" class="nav-link" data-tab="hobbies"><i class="fas fa-heart"></i><span>Hobbies</span></a></li>
+            <li><a href="#languages" class="nav-link" data-tab="languages"><i class="fas fa-language"></i><span>Languages</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-content">
+
+        <!-- ===== HOME TAB ===== -->
+        <section class="tab-content active" id="home">
+            <div class="home-container">
+                <div class="home-text">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="hero-name">Tejashwini</h1>
+                    <p class="hero-subtitle"><i class="fas fa-laptop-code"></i> B.Tech Student &bull; Aspiring Developer</p>
+                    <p class="hero-description">
+                        Welcome to my personal portfolio! I'm a passionate and driven first-year B.Tech student 
+                        eager to learn, grow, and make an impact through technology. Explore my journey, skills, 
+                        and projects right here.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary" data-tab="contact"><i class="fas fa-paper-plane"></i> Get in Touch</a>
+                        <a href="#projects" class="btn btn-outline" data-tab="projects"><i class="fas fa-eye"></i> View Projects</a>
+                    </div>
+                </div>
+                <div class="home-image">
+                    <div class="image-frame">
+                        <img src="profile.png" alt="Tejashwini — Profile Photo" id="profilePhoto">
+                    </div>
+                    <div class="image-decoration"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PERSONAL DETAILS TAB ===== -->
+        <section class="tab-content" id="personal">
+            <div class="section-header">
+                <i class="fas fa-user-circle section-icon"></i>
+                <h2>Personal Details</h2>
+                <p class="section-subtitle">Here's a little more about me</p>
+            </div>
+            <div class="card glass-card">
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fas fa-signature"></i></div>
+                        <div class="detail-info">
+                            <span class="detail-label">Full Name</span>
+                            <span class="detail-value">Tejashwini</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fas fa-user-tie"></i></div>
+                        <div class="detail-info">
+                            <span class="detail-label">Father's Name</span>
+                            <span class="detail-value">Mr. Rajesh Kumar</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fas fa-user-check"></i></div>
+                        <div class="detail-info">
+                            <span class="detail-label">Mother's Name</span>
+                            <span class="detail-value">Mrs. Lakshmi Devi</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fas fa-calendar-days"></i></div>
+                        <div class="detail-info">
+                            <span class="detail-label">Date of Birth</span>
+                            <span class="detail-value">15th August 2007</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fas fa-venus"></i></div>
+                        <div class="detail-info">
+                            <span class="detail-label">Gender</span>
+                            <span class="detail-value">Female</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fas fa-hourglass-half"></i></div>
+                        <div class="detail-info">
+                            <span class="detail-label">Age</span>
+                            <span class="detail-value">18 Years</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fas fa-people-group"></i></div>
+                        <div class="detail-info">
+                            <span class="detail-label">Siblings</span>
+                            <span class="detail-value">1 Brother</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT TAB ===== -->
+        <section class="tab-content" id="contact">
+            <div class="section-header">
+                <i class="fas fa-address-card section-icon"></i>
+                <h2>Contact Details</h2>
+                <p class="section-subtitle">Let's connect and collaborate</p>
+            </div>
+            <div class="contact-grid">
+                <a href="tel:+919876543210" class="contact-card glass-card" id="contactPhone">
+                    <div class="contact-icon phone"><i class="fas fa-phone"></i></div>
+                    <h3>Phone</h3>
+                    <p>+91 98765 43210</p>
+                </a>
+                <a href="mailto:tejashwini@email.com" class="contact-card glass-card" id="contactEmail">
+                    <div class="contact-icon email"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <p>tejashwini@email.com</p>
+                </a>
+                <a href="https://github.com/tejashwini" target="_blank" rel="noopener noreferrer" class="contact-card glass-card" id="contactGithub">
+                    <div class="contact-icon github"><i class="fab fa-github"></i></div>
+                    <h3>GitHub</h3>
+                    <p>github.com/tejashwini</p>
+                </a>
+                <a href="https://linkedin.com/in/tejashwini" target="_blank" rel="noopener noreferrer" class="contact-card glass-card" id="contactLinkedin">
+                    <div class="contact-icon linkedin"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/tejashwini</p>
+                </a>
+                <div class="contact-card glass-card full-width" id="contactAddress">
+                    <div class="contact-icon address"><i class="fas fa-location-dot"></i></div>
+                    <h3>Address</h3>
+                    <p>Hyderabad, Telangana, India — 500001</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT TAB ===== -->
+        <section class="tab-content" id="about">
+            <div class="section-header">
+                <i class="fas fa-circle-info section-icon"></i>
+                <h2>About Me</h2>
+                <p class="section-subtitle">A snapshot of who I am</p>
+            </div>
+            <div class="card glass-card about-card">
+                <div class="about-content">
+                    <div class="about-avatar">
+                        <img src="profile.png" alt="Tejashwini">
+                    </div>
+                    <div class="about-text">
+                        <p>
+                            Hi there! I'm <strong>Tejashwini</strong>, a first-year B.Tech student with a deep curiosity 
+                            for technology and a passion for problem-solving. I believe in continuous learning and strive to 
+                            build meaningful projects that combine creativity with code.
+                        </p>
+                        <p>
+                            I'm currently exploring web development, programming fundamentals, and open-source contributions. 
+                            My goal is to become a skilled software developer who creates solutions that positively impact 
+                            people's lives.
+                        </p>
+                        <p>
+                            Outside of academics, I enjoy reading, exploring new technologies, and participating in coding 
+                            challenges. I value teamwork, discipline, and a growth mindset in everything I do.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">1<sup>st</sup></span>
+                                <span class="stat-label">Year B.Tech</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Skills</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">1</span>
+                                <span class="stat-label">Project</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EDUCATION TAB ===== -->
+        <section class="tab-content" id="education">
+            <div class="section-header">
+                <i class="fas fa-graduation-cap section-icon"></i>
+                <h2>Education</h2>
+                <p class="section-subtitle">My academic journey so far</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot current"><i class="fas fa-laptop-code"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-badge current">Current</span>
+                        <h3>B.Tech — Computer Science & Engineering</h3>
+                        <p class="timeline-institution"><i class="fas fa-building-columns"></i> XYZ Engineering College, Hyderabad</p>
+                        <p class="timeline-year"><i class="fas fa-calendar"></i> 2025 – 2029 (1st Semester)</p>
+                        <p class="timeline-desc">Currently pursuing B.Tech with a focus on Computer Science. Learning data structures, algorithms, and web development fundamentals.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-book-open"></i></div>
+                    <div class="timeline-card glass-card">
+                        <h3>Intermediate — MPC (Maths, Physics, Chemistry)</h3>
+                        <p class="timeline-institution"><i class="fas fa-building-columns"></i> ABC Junior College, Hyderabad</p>
+                        <p class="timeline-year"><i class="fas fa-calendar"></i> 2023 – 2025</p>
+                        <p class="timeline-score"><i class="fas fa-star"></i> Score: 95%</p>
+                        <p class="timeline-desc">Completed intermediate education with distinction, building a strong foundation in mathematics and science.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-school"></i></div>
+                    <div class="timeline-card glass-card">
+                        <h3>10th Standard — SSC</h3>
+                        <p class="timeline-institution"><i class="fas fa-building-columns"></i> PQR High School, Hyderabad</p>
+                        <p class="timeline-year"><i class="fas fa-calendar"></i> 2023</p>
+                        <p class="timeline-score"><i class="fas fa-star"></i> GPA: 10.0</p>
+                        <p class="timeline-desc">Completed SSC with a perfect GPA, demonstrating academic excellence and commitment to studies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS TAB ===== -->
+        <section class="tab-content" id="skills">
+            <div class="section-header">
+                <i class="fas fa-code section-icon"></i>
+                <h2>Skills</h2>
+                <p class="section-subtitle">What I bring to the table</p>
+            </div>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-chip" id="skillHtml">
+                            <i class="fab fa-html5"></i> HTML
+                            <div class="skill-bar"><div class="skill-fill" style="--fill: 80%"></div></div>
+                        </div>
+                        <div class="skill-chip" id="skillCss">
+                            <i class="fab fa-css3-alt"></i> CSS
+                            <div class="skill-bar"><div class="skill-fill" style="--fill: 70%"></div></div>
+                        </div>
+                        <div class="skill-chip" id="skillJs">
+                            <i class="fab fa-js"></i> JavaScript
+                            <div class="skill-bar"><div class="skill-fill" style="--fill: 50%"></div></div>
+                        </div>
+                        <div class="skill-chip" id="skillC">
+                            <i class="fas fa-c"></i> C Language
+                            <div class="skill-bar"><div class="skill-fill" style="--fill: 65%"></div></div>
+                        </div>
+                        <div class="skill-chip" id="skillPython">
+                            <i class="fab fa-python"></i> Python
+                            <div class="skill-bar"><div class="skill-fill" style="--fill: 55%"></div></div>
+                        </div>
+                        <div class="skill-chip" id="skillGit">
+                            <i class="fab fa-git-alt"></i> Git & GitHub
+                            <div class="skill-bar"><div class="skill-fill" style="--fill: 60%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3><i class="fas fa-users"></i> Non-Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-chip soft" id="skillTeamwork">
+                            <i class="fas fa-handshake"></i> Teamwork
+                        </div>
+                        <div class="skill-chip soft" id="skillComm">
+                            <i class="fas fa-comments"></i> Communication
+                        </div>
+                        <div class="skill-chip soft" id="skillProblem">
+                            <i class="fas fa-lightbulb"></i> Problem Solving
+                        </div>
+                        <div class="skill-chip soft" id="skillTime">
+                            <i class="fas fa-clock"></i> Time Management
+                        </div>
+                        <div class="skill-chip soft" id="skillLeadership">
+                            <i class="fas fa-star"></i> Leadership
+                        </div>
+                        <div class="skill-chip soft" id="skillAdaptability">
+                            <i class="fas fa-rotate"></i> Adaptability
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ACHIEVEMENTS TAB ===== -->
+        <section class="tab-content" id="achievements">
+            <div class="section-header">
+                <i class="fas fa-trophy section-icon"></i>
+                <h2>Achievements</h2>
+                <p class="section-subtitle">Milestones I'm proud of</p>
+            </div>
+            <div class="achievements-container">
+                <div class="achievement-category">
+                    <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                    <div class="achievement-list">
+                        <div class="achievement-item glass-card" id="certPython">
+                            <div class="achievement-icon cert"><i class="fas fa-award"></i></div>
+                            <div class="achievement-info">
+                                <h4>Python Basics Certification</h4>
+                                <p>HackerRank — Completed foundational Python programming course</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item glass-card" id="certWeb">
+                            <div class="achievement-icon cert"><i class="fas fa-award"></i></div>
+                            <div class="achievement-info">
+                                <h4>Web Development Fundamentals</h4>
+                                <p>Coursera — Learned HTML, CSS, and responsive design principles</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-category">
+                    <h3><i class="fas fa-code"></i> Hackathons</h3>
+                    <div class="achievement-list">
+                        <div class="achievement-item glass-card" id="hackathon1">
+                            <div class="achievement-icon hack"><i class="fas fa-trophy"></i></div>
+                            <div class="achievement-info">
+                                <h4>College Hackathon 2025</h4>
+                                <p>Participated in a 24-hour coding hackathon at the college level, building a team project</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-category">
+                    <h3><i class="fas fa-medal"></i> Other Achievements</h3>
+                    <div class="achievement-list">
+                        <div class="achievement-item glass-card" id="achieveAcademic">
+                            <div class="achievement-icon other"><i class="fas fa-star"></i></div>
+                            <div class="achievement-info">
+                                <h4>Academic Excellence Award</h4>
+                                <p>Scored 10.0 GPA in 10th standard and 95% in Intermediate</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item glass-card" id="achieveVolunteer">
+                            <div class="achievement-icon other"><i class="fas fa-hand-holding-heart"></i></div>
+                            <div class="achievement-info">
+                                <h4>Volunteer at Tech Fest</h4>
+                                <p>Volunteered and helped organize the annual college tech fest</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS TAB ===== -->
+        <section class="tab-content" id="projects">
+            <div class="section-header">
+                <i class="fas fa-diagram-project section-icon"></i>
+                <h2>Projects</h2>
+                <p class="section-subtitle">Things I've built</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card glass-card" id="projectPortfolio">
+                    <div class="project-image">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3>My Portfolio Website</h3>
+                        <p>
+                            A clean, modern, and responsive personal portfolio website built from scratch using 
+                            HTML, CSS, and JavaScript. Features a tab-based navigation system, glassmorphism design, 
+                            smooth animations, and a fully mobile-friendly layout.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small btn-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/tejashwini/portfolio" class="btn btn-small btn-outline" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HOBBIES TAB ===== -->
+        <section class="tab-content" id="hobbies">
+            <div class="section-header">
+                <i class="fas fa-heart section-icon"></i>
+                <h2>Hobbies</h2>
+                <p class="section-subtitle">What I love doing in my free time</p>
+            </div>
+            <div class="hobbies-grid">
+                <div class="hobby-card glass-card" id="hobbyReading">
+                    <div class="hobby-icon"><i class="fas fa-book-open-reader"></i></div>
+                    <h3>Reading</h3>
+                    <p>I enjoy reading books on technology, self-improvement, and fiction</p>
+                </div>
+                <div class="hobby-card glass-card" id="hobbyCoding">
+                    <div class="hobby-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Coding</h3>
+                    <p>Exploring new programming languages and building fun projects</p>
+                </div>
+                <div class="hobby-card glass-card" id="hobbyMusic">
+                    <div class="hobby-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>Listening to Music</h3>
+                    <p>Music keeps me focused and energized throughout the day</p>
+                </div>
+                <div class="hobby-card glass-card" id="hobbyDrawing">
+                    <div class="hobby-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Drawing</h3>
+                    <p>Sketching and creating digital art during my free time</p>
+                </div>
+                <div class="hobby-card glass-card" id="hobbyTravel">
+                    <div class="hobby-icon"><i class="fas fa-mountain-sun"></i></div>
+                    <h3>Traveling</h3>
+                    <p>Exploring new places and experiencing different cultures</p>
+                </div>
+                <div class="hobby-card glass-card" id="hobbyPhotography">
+                    <div class="hobby-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Photography</h3>
+                    <p>Capturing beautiful moments and scenic landscapes</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LANGUAGES TAB ===== -->
+        <section class="tab-content" id="languages">
+            <div class="section-header">
+                <i class="fas fa-language section-icon"></i>
+                <h2>Languages</h2>
+                <p class="section-subtitle">Languages I can speak and understand</p>
+            </div>
+            <div class="languages-grid">
+                <div class="language-card glass-card" id="langTelugu">
+                    <div class="lang-circle">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            <path class="circle" stroke-dasharray="95, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                        </svg>
+                        <span class="lang-percent">95%</span>
+                    </div>
+                    <h3>Telugu</h3>
+                    <span class="lang-label">Native</span>
+                </div>
+                <div class="language-card glass-card" id="langHindi">
+                    <div class="lang-circle">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            <path class="circle" stroke-dasharray="80, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                        </svg>
+                        <span class="lang-percent">80%</span>
+                    </div>
+                    <h3>Hindi</h3>
+                    <span class="lang-label">Fluent</span>
+                </div>
+                <div class="language-card glass-card" id="langEnglish">
+                    <div class="lang-circle">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            <path class="circle" stroke-dasharray="85, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                        </svg>
+                        <span class="lang-percent">85%</span>
+                    </div>
+                    <h3>English</h3>
+                    <span class="lang-label">Proficient</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FLOATING EDIT BUTTON ===== -->
+    <button class="fab-edit" id="fabEdit" aria-label="Edit portfolio details">
+        <i class="fas fa-pen-to-square"></i>
+    </button>
+
+    <!-- ===== EDIT PANEL OVERLAY ===== -->
+    <div class="edit-overlay" id="editOverlay"></div>
+    <aside class="edit-panel" id="editPanel">
+        <div class="edit-panel-header">
+            <h2><i class="fas fa-pen-to-square"></i> Edit Details</h2>
+            <button class="edit-close" id="editClose" aria-label="Close editor"><i class="fas fa-xmark"></i></button>
+        </div>
+        <div class="edit-panel-body">
+
+            <!-- HOME SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editHome"><i class="fas fa-home"></i> Home<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editHome">
+                    <p class="edit-group-title">Profile Photo</p>
+                    <div class="photo-upload-area" id="photoUploadArea">
+                        <div class="photo-preview" id="photoPreview">
+                            <img src="profile.png" alt="Preview" id="photoPreviewImg">
+                        </div>
+                        <div class="photo-upload-info">
+                            <label class="photo-upload-btn" for="photoInput">
+                                <i class="fas fa-cloud-arrow-up"></i> Choose Photo
+                            </label>
+                            <input type="file" id="photoInput" accept="image/*" hidden>
+                            <p class="edit-hint" style="margin:4px 0 0">JPG, PNG or WebP. Max 2MB.</p>
+                            <button type="button" class="photo-remove-btn" id="photoRemove"><i class="fas fa-trash-can"></i> Remove</button>
+                        </div>
+                    </div>
+                    <label>Full Name <input type="text" id="editName" placeholder="Tejashwini"></label>
+                    <label>Subtitle <input type="text" id="editSubtitle" placeholder="B.Tech Student • Aspiring Developer"></label>
+                    <label>Welcome Message <textarea id="editWelcome" rows="3" placeholder="Welcome to my personal portfolio..."></textarea></label>
+                </div>
+            </div>
+
+            <!-- PERSONAL SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editPersonal"><i class="fas fa-user"></i> Personal Details<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editPersonal">
+                    <label>Full Name <input type="text" id="editFullName" placeholder="Tejashwini"></label>
+                    <label>Father's Name <input type="text" id="editFather" placeholder="Mr. Rajesh Kumar"></label>
+                    <label>Mother's Name <input type="text" id="editMother" placeholder="Mrs. Lakshmi Devi"></label>
+                    <label>Date of Birth <input type="text" id="editDob" placeholder="15th August 2007"></label>
+                    <label>Gender <input type="text" id="editGender" placeholder="Female"></label>
+                    <label>Age <input type="text" id="editAge" placeholder="18 Years"></label>
+                    <label>Siblings <input type="text" id="editSiblings" placeholder="1 Brother"></label>
+                </div>
+            </div>
+
+            <!-- CONTACT SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editContact"><i class="fas fa-address-book"></i> Contact Details<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editContact">
+                    <label>Phone Number <input type="text" id="editPhone" placeholder="+91 98765 43210"></label>
+                    <label>Email <input type="email" id="editEmail" placeholder="tejashwini@email.com"></label>
+                    <label>GitHub URL <input type="url" id="editGithub" placeholder="https://github.com/tejashwini"></label>
+                    <label>LinkedIn URL <input type="url" id="editLinkedin" placeholder="https://linkedin.com/in/tejashwini"></label>
+                    <label>Address <input type="text" id="editAddress" placeholder="Hyderabad, Telangana, India — 500001"></label>
+                </div>
+            </div>
+
+            <!-- ABOUT SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editAbout"><i class="fas fa-circle-info"></i> About Me<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editAbout">
+                    <label>Paragraph 1 <textarea id="editAbout1" rows="3" placeholder="Hi there! I'm Tejashwini..."></textarea></label>
+                    <label>Paragraph 2 <textarea id="editAbout2" rows="3" placeholder="I'm currently exploring..."></textarea></label>
+                    <label>Paragraph 3 <textarea id="editAbout3" rows="3" placeholder="Outside of academics..."></textarea></label>
+                </div>
+            </div>
+
+            <!-- EDUCATION SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editEducation"><i class="fas fa-graduation-cap"></i> Education<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editEducation">
+                    <p class="edit-group-title">B.Tech (Current)</p>
+                    <label>Degree Title <input type="text" id="editDegree" placeholder="B.Tech — Computer Science & Engineering"></label>
+                    <label>College <input type="text" id="editCollege" placeholder="XYZ Engineering College, Hyderabad"></label>
+                    <label>Year <input type="text" id="editDegreeYear" placeholder="2025 – 2029 (1st Semester)"></label>
+                    <label>Description <textarea id="editDegreeDesc" rows="2" placeholder="Currently pursuing B.Tech..."></textarea></label>
+                    <hr class="edit-divider">
+                    <p class="edit-group-title">Intermediate</p>
+                    <label>Title <input type="text" id="editInter" placeholder="Intermediate — MPC (Maths, Physics, Chemistry)"></label>
+                    <label>College <input type="text" id="editInterCollege" placeholder="ABC Junior College, Hyderabad"></label>
+                    <label>Year <input type="text" id="editInterYear" placeholder="2023 – 2025"></label>
+                    <label>Score <input type="text" id="editInterScore" placeholder="Score: 95%"></label>
+                    <label>Description <textarea id="editInterDesc" rows="2" placeholder="Completed intermediate..."></textarea></label>
+                    <hr class="edit-divider">
+                    <p class="edit-group-title">10th Standard</p>
+                    <label>Title <input type="text" id="editTenth" placeholder="10th Standard — SSC"></label>
+                    <label>School <input type="text" id="editTenthSchool" placeholder="PQR High School, Hyderabad"></label>
+                    <label>Year <input type="text" id="editTenthYear" placeholder="2023"></label>
+                    <label>Score <input type="text" id="editTenthScore" placeholder="GPA: 10.0"></label>
+                    <label>Description <textarea id="editTenthDesc" rows="2" placeholder="Completed SSC..."></textarea></label>
+                </div>
+            </div>
+
+            <!-- SKILLS SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editSkills"><i class="fas fa-code"></i> Skills<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editSkills">
+                    <p class="edit-group-title">Technical Skills (comma separated)</p>
+                    <label>Skills & Levels <textarea id="editTechSkills" rows="3" placeholder="HTML:80, CSS:70, JavaScript:50, C Language:65, Python:55, Git & GitHub:60"></textarea></label>
+                    <p class="edit-hint">Format: Skill Name:Level (e.g. HTML:80, CSS:70)</p>
+                    <p class="edit-group-title">Non-Technical Skills (comma separated)</p>
+                    <label>Skills <textarea id="editSoftSkills" rows="2" placeholder="Teamwork, Communication, Problem Solving, Time Management, Leadership, Adaptability"></textarea></label>
+                </div>
+            </div>
+
+            <!-- ACHIEVEMENTS SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editAchievements"><i class="fas fa-trophy"></i> Achievements<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editAchievements">
+                    <p class="edit-group-title">Certifications (one per line: Title | Description)</p>
+                    <textarea id="editCerts" rows="3" placeholder="Python Basics Certification | HackerRank — Completed foundational Python programming course
+Web Development Fundamentals | Coursera — Learned HTML, CSS, and responsive design principles"></textarea>
+                    <p class="edit-group-title">Hackathons (one per line: Title | Description)</p>
+                    <textarea id="editHackathons" rows="2" placeholder="College Hackathon 2025 | Participated in a 24-hour coding hackathon"></textarea>
+                    <p class="edit-group-title">Other Achievements (one per line: Title | Description)</p>
+                    <textarea id="editOtherAchieve" rows="3" placeholder="Academic Excellence Award | Scored 10.0 GPA in 10th standard
+Volunteer at Tech Fest | Volunteered and helped organize"></textarea>
+                </div>
+            </div>
+
+            <!-- PROJECTS SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editProjects"><i class="fas fa-diagram-project"></i> Projects<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editProjects">
+                    <label>Project Title <input type="text" id="editProjTitle" placeholder="My Portfolio Website"></label>
+                    <label>Tags (comma separated) <input type="text" id="editProjTags" placeholder="HTML, CSS, JavaScript"></label>
+                    <label>Description <textarea id="editProjDesc" rows="3" placeholder="A clean, modern, and responsive..."></textarea></label>
+                    <label>Live Demo URL <input type="url" id="editProjDemo" placeholder="https://..."></label>
+                    <label>Source Code URL <input type="url" id="editProjCode" placeholder="https://github.com/tejashwini/portfolio"></label>
+                </div>
+            </div>
+
+            <!-- HOBBIES SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editHobbies"><i class="fas fa-heart"></i> Hobbies<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editHobbies">
+                    <p class="edit-group-title">Hobbies (one per line: Name | Description)</p>
+                    <textarea id="editHobbiesList" rows="6" placeholder="Reading | I enjoy reading books on technology, self-improvement, and fiction
+Coding | Exploring new programming languages and building fun projects
+Listening to Music | Music keeps me focused and energized
+Drawing | Sketching and creating digital art
+Traveling | Exploring new places and experiencing different cultures
+Photography | Capturing beautiful moments and scenic landscapes"></textarea>
+                </div>
+            </div>
+
+            <!-- LANGUAGES SECTION -->
+            <div class="edit-section">
+                <button class="edit-accordion" data-section="editLanguages"><i class="fas fa-language"></i> Languages<i class="fas fa-chevron-down accordion-arrow"></i></button>
+                <div class="edit-accordion-content" id="editLanguages">
+                    <p class="edit-group-title">Languages (one per line: Name | Level% | Label)</p>
+                    <textarea id="editLangList" rows="3" placeholder="Telugu | 95 | Native
+Hindi | 80 | Fluent
+English | 85 | Proficient"></textarea>
+                </div>
+            </div>
+
+        </div>
+        <div class="edit-panel-footer">
+            <button class="btn btn-small btn-outline" id="editReset"><i class="fas fa-rotate-left"></i> Reset All</button>
+            <div class="edit-footer-right">
+                <button class="btn btn-small btn-outline" id="editCancel"><i class="fas fa-xmark"></i> Cancel</button>
+                <button class="btn btn-small btn-primary" id="editSave"><i class="fas fa-check"></i> Save Changes</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ===== TOAST NOTIFICATION ===== -->
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg">Changes saved!</span></div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>&copy; 2026 Tejashwini. Crafted with <i class="fas fa-heart"></i> and code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
